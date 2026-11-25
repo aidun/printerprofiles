@@ -193,8 +193,8 @@ Die Tests decken vier Bereiche ab: Hilfsfunktionen des Generators, das Lesen der
 Bambu-Bibliothek, die Konsistenz der Quelldaten (Vollständigkeit, Glow- und
 TPU-Regel für die 0.2-mm-Düse, Temperaturfenster, Klarheitsregel für transparente
 Varianten, Abgleich des `printers`-Schlüssels mit der Bibliothek) und das Ergebnis
-eines vollständigen Laufs — darunter die am Gerät verifizierte Referenzkombination
-SUNLU PETG Glow · H2C · 0.4 mm.
+eines vollständigen Laufs — darunter die am Gerät verifizierten Kombinationen
+SUNLU PETG Glow · H2C · 0.4 mm und SUNLU PETG · H2C · 0.4 mm.
 
 Wer einen Wert ändert, der in einem Test steht, ändert den Test bewusst mit — nicht
 umgekehrt.

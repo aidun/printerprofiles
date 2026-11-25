@@ -9,7 +9,7 @@ abrasive                     = false
 hardened                     = false
 transparent                  = false
 flexible                     = false
-status                       = "baseline"
+status                       = "validated-h2c-04"
 drying                       = "65 °C / 8 h — PETG ist stark hygroskopisch"
 storage                      = "zwingend trocken; feuchtes PETG fädelt und knackt beim Druck"
 nozzles                      = ["0.2", "0.4", "0.6"]
@@ -50,6 +50,8 @@ no_slow_down_for_cooling_on_outwalls = true
 
 # Ooze at the end of a wall loop shows as stringing and as a bulge along the
 # seam: cooler melt, a longer retraction and a longer wipe into the wall.
+# Confirmed on the H2C, 0.4 mm, level Normal: clearly less stringing and seam
+# bulge. Flow ratio and volumetric flow were not measured.
 [retraction]
 z_hop                        = 0.6
 length                       = 0.8

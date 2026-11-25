@@ -273,8 +273,10 @@ class TestGeneratedPresets(unittest.TestCase):
         self.assertEqual(preset["no_slow_down_for_cooling_on_outwalls"], ["1"])
 
     def test_optional_retraction_covers_every_variant(self):
+        # Confirmed on the machine for SUNLU PETG, H2C, 0.4 mm, level Normal.
         _, preset, _ = generate.build_filament(
             self.lib, "h2c", self.printers["h2c"], self.filaments["sunlu-petg"], "0.4")
+        self.assertEqual(preset["nozzle_temperature"], ["240"])
         self.assertEqual(preset["filament_retraction_length"], ["0.8"] * 3)
         self.assertEqual(preset["filament_wipe_distance"], ["2"] * 3)
         # Without the keys the base value stays.

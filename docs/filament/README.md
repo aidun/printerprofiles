@@ -11,7 +11,7 @@ Materialklassen: PLA, PETG, PETG-CF, TPU, ABS, ASA und ASA-CF.
 | **SUNLU PLA** | 0.2 · 0.4 · 0.6 | | 🔵 Startwert | [öffnen](sunlu-pla.md) |
 | **SUNLU PLA Glow** | 0.4 · 0.6 | ⚠️ abrasiv | 🔵 Startwert | [öffnen](sunlu-pla-glow.md) |
 | **SUNLU PLA Transparent** | 0.2 · 0.4 · 0.6 | 💧 klar | 🔵 Startwert | [öffnen](sunlu-pla-transparent.md) |
-| **SUNLU PETG** | 0.2 · 0.4 · 0.6 | | 🔵 Startwert | [öffnen](sunlu-petg.md) |
+| **SUNLU PETG** | 0.2 · 0.4 · 0.6 | | 🟢 H2C · 0.4 mm verifiziert | [öffnen](sunlu-petg.md) |
 | **SUNLU PETG Glow** | 0.4 · 0.6 | ⚠️ abrasiv | 🟢 H2C · 0.4 mm verifiziert | [öffnen](sunlu-petg-glow.md) |
 | **SUNLU PETG Transparent** | 0.2 · 0.4 · 0.6 | 💧 klar | 🔵 Startwert | [öffnen](sunlu-petg-transparent.md) |
 | **SUNLU PETG 2.0** | 0.2 · 0.4 · 0.6 | | 🔵 Startwert | [öffnen](sunlu-petg-2.md) |

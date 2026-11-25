@@ -66,7 +66,7 @@ bestimmt, wie schnell der Drucker das Material überhaupt fördern kann.
 
 | Drucker | 0.2 mm | 0.4 mm | 0.6 mm | Status |
 |---|---|---|---|---|
-| Bambu Lab H2C | **1.1** | **16.1** | **18.4** | 🔵 Startwerte |
+| Bambu Lab H2C | **1.1** | **16.1** | **18.4** | 🟢 0.4 mm am Gerät verifiziert |
 | Bambu Lab H3C | **1.1** | **16.1** | **18.4** | 🔵 Startwerte |
 | Bambu Lab X2D | **1** | **14** | **16** | 🔵 Startwerte |
 | Bambu Lab X1 Carbon | **1** | **14** | **16** | 🔵 Startwerte |

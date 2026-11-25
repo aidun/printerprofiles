@@ -1,6 +1,6 @@
 # SUNLU PETG
 
-[← Materialübersicht](README.md) · Status: 🔵 Startwert · Basis: `Generic PETG`
+[← Materialübersicht](README.md) · Status: 🟢 **verifiziert für H2C · 0.4 mm** (Stufe Normal) · Basis: `Generic PETG`
 
 Zähes, temperaturbeständiges PETG. Die richtige Wahl überall dort, wo PLA zu spröde
 oder zu wärmeempfindlich ist — Gehäuse, Halterungen, alles, was im Auto oder in der
@@ -13,15 +13,15 @@ verliert bei zu starker Kühlung die Schichthaftung.
 
 | Größe | Wert | Abweichung zu PLA |
 |---|---|---|
-| Düse | **240 °C** (erste Schicht 250 °C) | +25 °C |
+| Düse | **240 °C** (erste Schicht 250 °C) | +25 °C · 🟢 gedruckt |
 | Temperaturfenster | 230 – 260 °C | deutlich höher |
 | Bett | **70 °C** (erste Schicht 75 °C) | +15 °C |
 | Glasübergang | 71 °C | +16 °C |
-| Flussrate | 0.95 | −0.03 |
+| Flussrate | 0.95 | −0.03 · 🔵 nicht gemessen |
 | Lüfter | **30 – 40 %** | stark reduziert, schmales Fenster |
 | Überhangkühlung | 60 % | reduziert |
 | Z-Hop | **0.6 mm** | +0.2 mm |
-| Einzug | **0.8 mm**, Wischweg 2 mm | gegen Fäden und Wulst an der Naht |
+| Einzug | **0.8 mm**, Wischweg 2 mm | gegen Fäden und Wulst an der Naht · 🟢 gedruckt |
 | Abrasiv | nein | |
 | Trocknung | **65 °C / 8 h** | wärmer und länger |
 | Lagerung | zwingend trocken | kritisch |
