@@ -16,7 +16,7 @@ nozzles                      = ["0.2", "0.4", "0.6"]
 description                  = "Zähes, temperaturbeständiges PETG. Braucht reduzierte Kühlung für Schichthaftung, höheren Z-Hop gegen Fädenbildung und eine kühlere erste Schicht gegen zu starke Betthaftung."
 
 [temperature]
-nozzle                       = 245
+nozzle                       = 240
 nozzle_initial               = 250
 range_low                    = 230
 range_high                   = 260
@@ -48,5 +48,9 @@ close_fan_the_first_x_layers = 2
 # width and gloss from layer to layer, which is what shows as layer lines.
 no_slow_down_for_cooling_on_outwalls = true
 
+# Ooze at the end of a wall loop shows as stringing and as a bulge along the
+# seam: cooler melt, a longer retraction and a longer wipe into the wall.
 [retraction]
 z_hop                        = 0.6
+length                       = 0.8
+wipe_distance                = 2

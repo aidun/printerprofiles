@@ -57,7 +57,7 @@ Volumenstrom bezogen auf den X1 Carbon mit 0.4-mm-Düse; die übrigen Drucker we
 
 | | PLA | PLA Glow | PLA Transp. | PETG | PETG Glow | PETG Transp. | PETG 2.0 | PETG Matte | TPU | ABS |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Düse | 215 °C | 225 °C | 223 °C | 245 °C | 248 °C | 252 °C | 245 °C | 245 °C | 225 °C | 260 °C |
+| Düse | 215 °C | 225 °C | 223 °C | 240 °C | 248 °C | 252 °C | 245 °C | 245 °C | 225 °C | 260 °C |
 | Bett | 55 °C | 55 °C | 55 °C | 70 °C | 70 °C | 70 °C | 70 °C | 70 °C | 35 °C | 95 °C |
 | Glasübergang | 55 °C | 55 °C | 55 °C | 71 °C | 71 °C | 71 °C | 71 °C | 71 °C | 30 °C | **108 °C** |
 | Flussrate | 0.98 | 0.96 | 0.98 | 0.95 | 0.98 | 0.95 | 0.95 | 0.95 | 1.00 | 0.95 |
@@ -91,7 +91,7 @@ Volumenstrom bezogen auf den X1 Carbon mit 0.4-mm-Düse; die übrigen Drucker we
 | Düsen | alle drei | alle drei | **0.4 · 0.6** | alle drei |
 
 Geeetech fährt durchweg kühler als die anderen drei Hersteller: 210 °C beim PLA+ gegen
-220 °C bei eSUN, 230 °C beim PETG gegen 243 beziehungsweise 245 °C. Dieselbe Linie zeigt
+220 °C bei eSUN, 230 °C beim PETG gegen 243 beziehungsweise 240 °C. Dieselbe Linie zeigt
 sich beim Durchsatz — 12 statt 16 mm³/s bei PLA, 10 statt 13 bei PETG. Die Werte stammen
 aus Geeetechs **eigenen** Profilen der Bambu-Studio-Bibliothek
 (`Generic PLA @Geeetech`, `Generic PETG @Geeetech`), sind also keine Vorsicht dieses
@@ -135,7 +135,7 @@ führt — und diese Bibliothek kennt für Silk **keine 0.2-mm-Variante**.
 | Sichtteile, Modelle, schnelle Prototypen | SUNLU PLA · Bambu PLA Basic |
 | Matte Sichtflächen, versteckte Schichtlinien | **Geeetech PLA Matte** · SUNLU PETG Matte |
 | Seidenglanz, Dekorteile, Vasen | **Geeetech PLA Silk** |
-| Schonender PETG-Einstieg, wenig Fäden | **Geeetech PETG** — 230 statt 245 °C |
+| Schonender PETG-Einstieg, wenig Fäden | **Geeetech PETG** — 230 statt 240 °C |
 | Kürzeste Druckzeit | **Bambu PLA Basic** · **Bambu PETG HF** |
 | Halterungen, Clips, Rastverbindungen | **eSUN PLA+** · Geeetech PLA+ 2.0 |
 | Wärme, Sonne, mechanische Dauerlast | jedes PETG |

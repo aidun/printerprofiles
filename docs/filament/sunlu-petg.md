@@ -13,7 +13,7 @@ verliert bei zu starker Kühlung die Schichthaftung.
 
 | Größe | Wert | Abweichung zu PLA |
 |---|---|---|
-| Düse | **245 °C** (erste Schicht 250 °C) | +30 °C |
+| Düse | **240 °C** (erste Schicht 250 °C) | +25 °C |
 | Temperaturfenster | 230 – 260 °C | deutlich höher |
 | Bett | **70 °C** (erste Schicht 75 °C) | +15 °C |
 | Glasübergang | 71 °C | +16 °C |
@@ -21,6 +21,7 @@ verliert bei zu starker Kühlung die Schichthaftung.
 | Lüfter | **30 – 40 %** | stark reduziert, schmales Fenster |
 | Überhangkühlung | 60 % | reduziert |
 | Z-Hop | **0.6 mm** | +0.2 mm |
+| Einzug | **0.8 mm**, Wischweg 2 mm | gegen Fäden und Wulst an der Naht |
 | Abrasiv | nein | |
 | Trocknung | **65 °C / 8 h** | wärmer und länger |
 | Lagerung | zwingend trocken | kritisch |

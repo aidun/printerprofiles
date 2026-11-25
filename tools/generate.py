@@ -216,6 +216,12 @@ def build_filament(lib, printer_id, printer, filament, nozzle):
     if "no_slow_down_for_cooling_on_outwalls" in cooling:
         preset["no_slow_down_for_cooling_on_outwalls"] = [
             "1" if cooling["no_slow_down_for_cooling_on_outwalls"] else "0"]
+    # Optional retraction values replace the base value on every extruder variant.
+    retraction = filament["retraction"]
+    for key, target in (("length", "filament_retraction_length"),
+                        ("wipe_distance", "filament_wipe_distance")):
+        if key in retraction:
+            preset[target] = [str(retraction[key])] * count
     meta = {
         "file": f"filament/{name}.json",
         "name": name,
