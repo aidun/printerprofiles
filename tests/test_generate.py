@@ -402,6 +402,8 @@ class TestSupportPresets(unittest.TestCase):
         self.assertEqual(preset["support_interface_spacing"], "0.3")
         self.assertEqual(preset["support_object_xy_distance"], "0.45")
         self.assertEqual(preset["tree_support_wall_count"], "2")
+        self.assertEqual(preset["support_critical_regions_only"], "1")
+        self.assertEqual(preset["support_on_build_plate_only"], "1")
         self.assertEqual(preset["support_interface_speed"], ["50", "50"])
 
     def test_interface_is_slowed_and_not_ironed_everywhere(self):

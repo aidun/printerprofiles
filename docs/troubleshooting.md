@@ -235,6 +235,8 @@ Sie setzt Baumstützen, die beim Druck fest stehen und sich danach sauber lösen
 | `support_interface_spacing` | 0.5 | 0.3 | glattere Unterseite |
 | `support_object_xy_distance` | 0.35 | 0.45 | Äste schmelzen nicht an Wänden an |
 | `tree_support_wall_count` | auto | 2 | steifere Äste, hohe Bäume knicken nicht |
+| `support_critical_regions_only` | aus | an | Stützen nur an kritischen Stellen wie spitzen Enden und Auskragungen |
+| `support_on_build_plate_only` | aus | an | Äste stehen nur auf dem Bett, nie auf dem Teil |
 | `support_interface_speed` | 80 mm/s | 50 mm/s | Kontaktbahnen liegen gleichmäßiger |
 
 Das Teil bildet die oberste Kontaktschicht auf seiner Unterseite ab — deshalb
@@ -285,9 +287,11 @@ Löst sich die Kontaktschicht schon während des Drucks vom Teil, hilft als Erfa
 ein Luftspalt von 0.1 mm statt 0. Die Einstellungen folgen Bambus Empfehlung für
 Stützfilament; am Gerät gedruckt ist diese Kombination hier noch nicht.
 
-Stützen wachsen nicht nur vom Bett aus. Wo ein Ast das Bett nicht erreicht, steht er
-auf dem Teil selbst und hinterlässt dort eine Spur. `support_on_build_plate_only`
-verhindert das, lässt solche Überhänge aber ohne Warnung ungestützt — deshalb bleibt es aus.
+Beide Einschränkungen lassen bewusst Überhänge ungestützt: flache Überhänge, die
+keine kritische Stelle sind, und solche, unter denen kein Ast das Bett erreicht.
+Bambu Studio warnt dabei nicht. Vor dem Druck in der Vorschau prüfen, ob alle
+wichtigen Überhänge gestützt sind; sonst im Slicer `support_critical_regions_only`
+oder `support_on_build_plate_only` ausschalten.
 
 ---
 

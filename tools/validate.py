@@ -40,7 +40,10 @@ def known_keys(lib: Library) -> tuple[set[str], set[str]]:
     for data in lib.processes.values():
         process.update(data)
     own = {"type", "from", "version", "name", "inherits", "compatible_printers"}
-    return filament | own, process | own
+    # Options Bambu Studio knows but no library profile sets; checked against
+    # the strings in the Bambu Studio binary.
+    studio_only = {"support_critical_regions_only"}
+    return filament | own, process | own | studio_only
 
 
 def main() -> int:
