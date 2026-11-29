@@ -43,5 +43,10 @@ close_fan_the_first_x_layers = 2
 # width and gloss from layer to layer, which is what shows as layer lines.
 no_slow_down_for_cooling_on_outwalls = true
 
+# Same ooze fix as the confirmed one on SUNLU PETG: a longer retraction and a
+# longer wipe. The nozzle stays at the measured 248 °C, the pigment needs the
+# heat and the window ends at 245 °C. Not yet printed again.
 [retraction]
 z_hop                        = 0.6
+length                       = 0.8
+wipe_distance                = 2

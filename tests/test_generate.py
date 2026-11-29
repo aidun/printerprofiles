@@ -279,9 +279,21 @@ class TestGeneratedPresets(unittest.TestCase):
         self.assertEqual(preset["nozzle_temperature"], ["240"])
         self.assertEqual(preset["filament_retraction_length"], ["0.8"] * 3)
         self.assertEqual(preset["filament_wipe_distance"], ["2"] * 3)
-        # Without the keys the base value stays.
+        # Same fix for the matte variant, reported stringing on White.
+        _, preset, _ = generate.build_filament(
+            self.lib, "h2c", self.printers["h2c"], self.filaments["sunlu-petg-matte"], "0.4")
+        self.assertEqual(preset["nozzle_temperature"], ["240"])
+        self.assertEqual(preset["filament_retraction_length"], ["0.8"] * 3)
+        self.assertEqual(preset["filament_wipe_distance"], ["2"] * 3)
+        # Glow keeps its measured temperature and takes only the retraction.
         _, preset, _ = generate.build_filament(
             self.lib, "h2c", self.printers["h2c"], self.filaments["sunlu-petg-glow"], "0.4")
+        self.assertEqual(preset["nozzle_temperature"], ["248"])
+        self.assertEqual(preset["filament_retraction_length"], ["0.8"] * 3)
+        self.assertEqual(preset["filament_wipe_distance"], ["2"] * 3)
+        # Without the keys the base value stays.
+        _, preset, _ = generate.build_filament(
+            self.lib, "h2c", self.printers["h2c"], self.filaments["sunlu-petg-2"], "0.4")
         self.assertNotIn("filament_retraction_length", preset)
 
     def test_every_base_resolves_for_every_machine(self):

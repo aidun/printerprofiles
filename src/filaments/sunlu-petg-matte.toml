@@ -16,7 +16,7 @@ nozzles                      = ["0.2", "0.4", "0.6"]
 description                  = "PETG mit matter Oberfläche. Die Mattierung kommt von Füllstoffen, die den Schmelzfluss bremsen; der Volumenstrom liegt deshalb unter dem von SUNLU PETG."
 
 [temperature]
-nozzle                       = 245
+nozzle                       = 240
 nozzle_initial               = 250
 range_low                    = 230
 range_high                   = 260
@@ -46,5 +46,11 @@ close_fan_the_first_x_layers = 2
 # width and gloss from layer to layer, which is what shows as layer lines.
 no_slow_down_for_cooling_on_outwalls = true
 
+# Reported on White: stringing at the end of a wall loop left small gaps in
+# the walls, the ooze is missing where the next loop starts. Same fix as the
+# confirmed one on SUNLU PETG: cooler melt, longer retraction, longer wipe.
+# Not yet printed again.
 [retraction]
 z_hop                        = 0.6
+length                       = 0.8
+wipe_distance                = 2

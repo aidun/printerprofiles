@@ -276,8 +276,8 @@
         "nil"
     ],
     "filament_retraction_length": [
-        "0.4",
-        "0.4"
+        "0.8",
+        "0.8"
     ],
     "filament_retraction_minimum_travel": [
         "nil"
@@ -338,8 +338,8 @@
         "1"
     ],
     "filament_wipe_distance": [
-        "1",
-        "1"
+        "2",
+        "2"
     ],
     "filament_z_hop": [
         "0.6"

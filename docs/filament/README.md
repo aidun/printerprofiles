@@ -57,7 +57,7 @@ Volumenstrom bezogen auf den X1 Carbon mit 0.4-mm-Düse; die übrigen Drucker we
 
 | | PLA | PLA Glow | PLA Transp. | PETG | PETG Glow | PETG Transp. | PETG 2.0 | PETG Matte | TPU | ABS |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Düse | 215 °C | 225 °C | 223 °C | 240 °C | 248 °C | 252 °C | 245 °C | 245 °C | 225 °C | 260 °C |
+| Düse | 215 °C | 225 °C | 223 °C | 240 °C | 248 °C | 252 °C | 245 °C | 240 °C | 225 °C | 260 °C |
 | Bett | 55 °C | 55 °C | 55 °C | 70 °C | 70 °C | 70 °C | 70 °C | 70 °C | 35 °C | 95 °C |
 | Glasübergang | 55 °C | 55 °C | 55 °C | 71 °C | 71 °C | 71 °C | 71 °C | 71 °C | 30 °C | **108 °C** |
 | Flussrate | 0.98 | 0.96 | 0.98 | 0.95 | 0.98 | 0.95 | 0.95 | 0.95 | 1.00 | 0.95 |

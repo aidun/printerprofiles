@@ -37,6 +37,7 @@ Kühlungsempfindlichkeit von PETG.
 | Lüfter | **20 – 30 %** | 🔵 Untergrenze von gemessenen 10 % angehoben, siehe [Schichtlinien](../troubleshooting.md#sichtbare-schichtlinien) |
 | Überhangkühlung | 40 % | |
 | Z-Hop | 0.6 mm | |
+| Einzug | **0.8 mm**, Wischweg 2 mm | gegen Fäden, noch nicht nachgedruckt |
 | Düsen | 0.4 · 0.6 mm | **0.2 mm entfällt** |
 | Trocknung | 65 °C / 8 h | zwingend |
 
