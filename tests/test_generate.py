@@ -224,9 +224,6 @@ class TestSources(unittest.TestCase):
         # Quality and Normal carry what shows on the part without slowing the
         # print; Fast stays on Bambu's values. Only Quality uses Arachne.
         surface = {
-            "seam_slope_type": "external",
-            "override_filament_scarf_seam_setting": "1",
-            "wall_infill_order": "inner-outer-inner wall/infill",
             "seam_placement_away_from_overhangs": "1",
             "reduce_crossing_wall": "1",
         }
@@ -237,7 +234,16 @@ class TestSources(unittest.TestCase):
         for key in surface:
             self.assertNotIn(key, self.levels["fast"]["parameters"])
         self.assertEqual(self.levels["quality"]["parameters"]["wall_generator"], "arachne")
+        # The outer wall between two inner walls needs three walls; with two,
+        # every travel would start on the outer wall.
+        self.assertEqual(self.levels["quality"]["parameters"]["wall_infill_order"],
+                         "inner-outer-inner wall/infill")
+        self.assertNotIn("wall_infill_order", self.levels["normal"]["parameters"])
         self.assertNotIn("wall_generator", self.levels["normal"]["parameters"])
+        # No scarf seam: its ramp ran out beside cut-outs and left streaks.
+        for level_id in ("quality", "normal", "fast"):
+            self.assertNotIn("override_filament_scarf_seam_setting",
+                             self.levels[level_id]["parameters"])
 
 
 class TestGeneratedPresets(unittest.TestCase):
@@ -283,6 +289,7 @@ class TestGeneratedPresets(unittest.TestCase):
         _, preset, _ = generate.build_filament(
             self.lib, "h2c", self.printers["h2c"], self.filaments["sunlu-petg-matte"], "0.4")
         self.assertEqual(preset["nozzle_temperature"], ["240"])
+        self.assertEqual(preset["filament_z_hop"], ["0.2"])
         self.assertEqual(preset["filament_retraction_length"], ["0.8"] * 3)
         self.assertEqual(preset["filament_wipe_distance"], ["2"] * 3)
         # Glow keeps its measured temperature and takes only the retraction.

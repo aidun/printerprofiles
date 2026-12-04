@@ -49,8 +49,10 @@ no_slow_down_for_cooling_on_outwalls = true
 # Reported on White: stringing at the end of a wall loop left small gaps in
 # the walls, the ooze is missing where the next loop starts. Same fix as the
 # confirmed one on SUNLU PETG: cooler melt, longer retraction, longer wipe.
-# Not yet printed again.
+# Printed again with dry filament (65 °C / 8 h): no change. 'Bambu PETG Matte
+# @BBL H2C' lifts only 0.2 mm; a high lift pulls the ooze up into strings, so
+# z-hop follows Bambu. Not yet printed again.
 [retraction]
-z_hop                        = 0.6
+z_hop                        = 0.2
 length                       = 0.8
 wipe_distance                = 2

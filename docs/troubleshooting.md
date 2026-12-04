@@ -17,6 +17,7 @@ und sagt, welcher Wert in `src/` anzupassen ist.
 | Wände zu dünn, Löcher in der Oberfläche | Unterextrusion | [Unterextrusion](#unterextrusion) |
 | Teil lässt sich in Schichten trennen | zu kalt, Kühlung zu stark | [Schichthaftung](#schichthaftung) |
 | Schichtlinien deutlich sichtbar, Glanzbänder | Schichten ungleich gekühlt oder gebremst | [Sichtbare Schichtlinien](#sichtbare-schichtlinien) |
+| Raue Streifen seitlich neben Löchern und Ausschnitten | Scarf-Naht im Projekt aktiv | [Streifen neben Ausschnitten](#streifen-neben-ausschnitten) |
 | Maße stimmen nicht | Flussrate falsch | [Maßhaltigkeit](#maßhaltigkeit) |
 | Knacken beim Druck, Blasen im Material | Filament feucht | [Feuchtigkeit](#feuchtigkeit) |
 | Überhänge hängen durch | zu heiß, zu wenig Kühlung | [Überhänge](#überhänge) |
@@ -151,6 +152,24 @@ Bleiben die Linien sichtbar:
    die wie Schichtlinien aussehen — [trocknen](#feuchtigkeit).
 4. **Mechanik prüfen.** Wiederholen sich die Linien in festem Abstand, liegt es an
    Z-Achse oder Riemen, nicht am Profil.
+
+---
+
+## Streifen neben Ausschnitten
+
+Neben Löchern und Ausschnitten (etwa Sternen in einer Laterne) laufen raue,
+waagerechte Riefen 1–2 cm zur Seite, immer auf Höhe des Ausschnitts.
+
+Ursache ist die schräg auslaufende Naht (Scarf-Naht). Mit der ausgerichteten Naht
+setzt Bambu Studio den Nahtanfang in einspringende Ecken, also in die Zacken des
+Ausschnitts. Von dort läuft die Rampe stufenweise zur Seite, und PETG zieht auf ihr
+nach. Am SUNLU PETG auf dem H2C lagen alle Riefen genau auf diesen Rampen.
+
+Die Profile lassen die Scarf-Naht deshalb aus, wie Bambu ab Werk. Ein Projekt, das
+mit älteren Profilen angelegt wurde, hält sie aber als eigene Einstellung fest: In
+Bambu Studio unter *Qualität → Naht* den Scarf-Naht-Typ auf *Keine* zurücksetzen
+(oranges Rückgängig-Symbol) und neu slicen. Das gilt genauso für die Wandreihenfolge
+*innen-außen-innen* in *Normal*-Projekten mit zwei Wänden.
 
 ---
 

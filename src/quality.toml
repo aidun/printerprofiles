@@ -10,10 +10,13 @@
 # "parameters" are scalar values written straight into the profile.
 #
 # Quality and Normal also carry settings that cost no print time but show on
-# the part: a scarf seam on the outer wall (set here, overriding the filament
-# profile, where Bambu leaves it off for every material), the outer wall
-# printed between two inner walls, seams kept off overhangs and travel routed
-# around outer walls. Quality adds the Arachne wall generator for fine detail.
+# the part: seams kept off overhangs and travel routed around outer walls.
+# No scarf seam: with aligned seams it snaps into concave corners such as
+# cut-out stars, and the 10 mm ramp then runs out beside the hole; SUNLU PETG
+# on the H2C left rough streaks exactly there. Bambu leaves it off for every
+# material, so the filament profile decides. Quality, with three walls,
+# also prints the outer wall between two inner walls and adds the Arachne wall
+# generator for fine detail.
 #
 # "speed" holds factors, not absolute speeds. Bambu stores speeds as an array
 # with one entry per extruder variant (A1/A1 mini: 1, X1C/P1S: 2, H2C: 4). The
@@ -37,8 +40,6 @@ sparse_infill_density                = "20%"
 sparse_infill_pattern                = "grid"
 seam_position                        = "aligned"
 enable_arc_fitting                   = "1"
-seam_slope_type                      = "external"
-override_filament_scarf_seam_setting = "1"
 wall_infill_order                    = "inner-outer-inner wall/infill"
 seam_placement_away_from_overhangs   = "1"
 reduce_crossing_wall                 = "1"
@@ -66,9 +67,9 @@ sparse_infill_density                = "15%"
 sparse_infill_pattern                = "grid"
 seam_position                        = "aligned"
 enable_arc_fitting                   = "1"
-seam_slope_type                      = "external"
-override_filament_scarf_seam_setting = "1"
-wall_infill_order                    = "inner-outer-inner wall/infill"
+# No inner-outer-inner here: with two walls there is no inner wall to start
+# from, so every travel lands straight on the visible outer wall. Ooze lost on
+# the travel then shows as gaps and strings on the surface (SUNLU PETG Matte).
 seam_placement_away_from_overhangs   = "1"
 reduce_crossing_wall                 = "1"
 [normal.speed]

@@ -342,7 +342,7 @@
         "2"
     ],
     "filament_z_hop": [
-        "0.6"
+        "0.2"
     ],
     "filament_z_hop_types": [
         "Spiral Lift",
