@@ -3,7 +3,7 @@
 > **Generierte Datei.** Nicht von Hand bearbeiten — sie entsteht aus
 > `dist/_index.json` über `python3 tools/build_docs.py`.
 
-Das Repository enthält **610 Filamentprofile** und **144 Prozessprofile**.
+Das Repository enthält **624 Filamentprofile** und **144 Prozessprofile**.
 
 ---
 
@@ -17,7 +17,7 @@ bestimmt, wie schnell der Drucker das Material überhaupt fördern kann.
 
 ### SUNLU
 
-10 Materialien.
+11 Materialien.
 
 #### SUNLU PLA
 
@@ -158,6 +158,21 @@ bestimmt, wie schnell der Drucker das Material überhaupt fördern kann.
 | Bambu Lab P1P | **1.9** | **14.2** | **14.2** | 🔵 Startwerte |
 | Bambu Lab A1 | **1.8** | **13.5** | **13.5** | 🔵 Startwerte |
 | Bambu Lab A1 mini | — | — | — | — |
+
+#### SUNLU PA6-CF
+
+| Drucker | 0.2 mm | 0.4 mm | 0.6 mm | Status |
+|---|---|---|---|---|
+| Bambu Lab H2C | — | **9.2** | **9.2** | 🔵 Startwerte |
+| Bambu Lab H3C | — | **9.2** | **9.2** | 🔵 Startwerte |
+| Bambu Lab X2D | — | **8** | **8** | 🔵 Startwerte |
+| Bambu Lab X1 Carbon | — | **8** | **8** | 🔵 Startwerte |
+| Bambu Lab P1S | — | **7.6** | **7.6** | 🔵 Startwerte |
+| Bambu Lab P1P | — | **7.6** | **7.6** | 🔵 Startwerte |
+| Bambu Lab A1 | — | **7.2** | **7.2** | 🔵 Startwerte |
+| Bambu Lab A1 mini | — | — | — | — |
+
+> ⚠️ **Abrasiv.** Gehärtete Düse zwingend erforderlich. Die 0.2-mm-Düse ist für dieses Material gesperrt — siehe [Düsen](nozzles.md).
 
 ### eSUN
 
@@ -792,6 +807,20 @@ setzt, steht auf den vom Hersteller abgestimmten Werten. Die Profile erben nicht
 | `SUNLU ABS X2D 0.2` | `Generic ABS @BBL X2D 0.2 nozzle` |
 | `SUNLU ABS X2D 0.4` | `Generic ABS @BBL X2D 0.4 nozzle` |
 | `SUNLU ABS X2D 0.6` | `Generic ABS @BBL X2D` |
+| `SUNLU PA6-CF A1 0.4` | `Generic PA-CF @BBL A1` |
+| `SUNLU PA6-CF A1 0.6` | `Generic PA-CF @BBL A1` |
+| `SUNLU PA6-CF H2C 0.4` | `Generic PA-CF @BBL H2C 0.4 nozzle` |
+| `SUNLU PA6-CF H2C 0.6` | `Generic PA-CF @BBL H2C` |
+| `SUNLU PA6-CF H3C 0.4` | `Generic PA-CF @BBL H3C 0.4 nozzle` |
+| `SUNLU PA6-CF H3C 0.6` | `Generic PA-CF @BBL H3C 0.4 nozzle` |
+| `SUNLU PA6-CF P1P 0.4` | `Generic PA-CF @BBL P1P` |
+| `SUNLU PA6-CF P1P 0.6` | `Generic PA-CF @BBL P1P` |
+| `SUNLU PA6-CF P1S 0.4` | `Generic PA-CF` |
+| `SUNLU PA6-CF P1S 0.6` | `Generic PA-CF` |
+| `SUNLU PA6-CF X1C 0.4` | `Generic PA-CF` |
+| `SUNLU PA6-CF X1C 0.6` | `Generic PA-CF` |
+| `SUNLU PA6-CF X2D 0.4` | `Generic PA-CF @BBL X2D 0.4 nozzle` |
+| `SUNLU PA6-CF X2D 0.6` | `Generic PA-CF @BBL X2D` |
 | `SUNLU PETG 2.0 A1 0.2` | `Generic PETG @BBL A1 0.2 nozzle` |
 | `SUNLU PETG 2.0 A1 0.4` | `Generic PETG @BBL A1` |
 | `SUNLU PETG 2.0 A1 0.6` | `Generic PETG @BBL A1` |

@@ -82,4 +82,4 @@ braucht, kommt an PETG nicht vorbei.
 
 ---
 
-[← SUNLU ABS](sunlu-abs.md) · [Materialübersicht](README.md) · [eSUN PLA+ Glow →](esun-pla-plus-glow.md)
+[← SUNLU PA6-CF](sunlu-pa6-cf.md) · [Materialübersicht](README.md) · [eSUN PLA+ Glow →](esun-pla-plus-glow.md)

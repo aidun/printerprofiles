@@ -137,4 +137,4 @@ Dort gehört [Bambu ASA](bambu-asa.md) hin.
 
 ---
 
-[← SUNLU TPU](sunlu-tpu.md) · [Materialübersicht](README.md) · [eSUN PLA+ →](esun-pla-plus.md)
+[← SUNLU TPU](sunlu-tpu.md) · [Materialübersicht](README.md) · [SUNLU PA6-CF →](sunlu-pa6-cf.md)

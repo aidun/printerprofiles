@@ -1,6 +1,6 @@
 id                           = "bambu-pla-glow"
 label                        = "Bambu PLA Glow"
-order                        = 22
+order                        = 23
 short                        = "PLA Glow"
 brand                        = "Bambu Lab"
 material                     = "PLA"

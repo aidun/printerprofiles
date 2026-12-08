@@ -95,7 +95,7 @@ class TestSources(unittest.TestCase):
             self.assertEqual(filament["id"], key)
             self.assertIn(filament["brand"], {"SUNLU", "eSUN", "Geeetech", "Bambu Lab"})
             self.assertIn(filament["material"],
-                          {"PLA", "PETG", "PETG-CF", "TPU", "ABS", "ASA", "ASA-CF"})
+                          {"PLA", "PETG", "PETG-CF", "TPU", "ABS", "ASA", "ASA-CF", "PA6-CF"})
             orders.append(filament["order"])
         self.assertEqual(orders, list(range(1, len(self.filaments) + 1)))
 
@@ -124,7 +124,7 @@ class TestSources(unittest.TestCase):
         # for which the library ships no profile anyway.
         fibre = sorted(k for k, f in self.filaments.items()
                        if f["material"].endswith("-CF"))
-        self.assertEqual(fibre, ["bambu-asa-cf", "bambu-petg-cf", "esun-petg-cf"])
+        self.assertEqual(fibre, ["bambu-asa-cf", "bambu-petg-cf", "esun-petg-cf", "sunlu-pa6-cf"])
         for key in fibre:
             self.assertTrue(self.filaments[key]["abrasive"], key)
             self.assertTrue(self.filaments[key]["hardened"], key)
@@ -259,7 +259,7 @@ class TestGeneratedPresets(unittest.TestCase):
                        for f in self.filaments.values())
         # Every level exists twice: plain and with supports.
         process = len(self.printers) * 3 * len(self.levels) * 2
-        self.assertEqual((filament, process), (610, 144))
+        self.assertEqual((filament, process), (624, 144))
 
     def test_verified_reference_preset_is_reproduced(self):
         # Values confirmed on the machine for SUNLU PETG Glow, H2C, 0.4 mm.
@@ -348,7 +348,7 @@ class TestGeneratedPresets(unittest.TestCase):
             else:
                 self.assertIn(filament["base"],
                               {"Generic PLA", "Generic PLA Silk", "Generic PETG",
-                               "Generic PETG-CF", "Generic TPU", "Generic ABS"})
+                               "Generic PETG-CF", "Generic PA-CF", "Generic TPU", "Generic ABS"})
 
     def test_volumetric_flow_scales_with_the_printer(self):
         values = {}

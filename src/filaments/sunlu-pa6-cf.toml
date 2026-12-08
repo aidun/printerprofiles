@@ -1,0 +1,65 @@
+id                           = "sunlu-pa6-cf"
+label                        = "SUNLU PA6-CF"
+order                        = 11
+short                        = "PA6-CF"
+brand                        = "SUNLU"
+material                     = "PA6-CF"
+base                         = "Generic PA-CF"
+# SUNLU: "abrasion-resistant nozzle, e.g. hardened steel"; 20 % carbon fibre.
+abrasive                     = true
+hardened                     = true
+transparent                  = false
+flexible                     = false
+status                       = "baseline"
+drying                       = "80 °C / 24 h oder 110 °C / 4 h"
+storage                      = "zwingend trocken und luftdicht mit Silikagel; Nylon zieht binnen Stunden Wasser"
+nozzles                      = ["0.4", "0.6"]
+# 'Generic PA-CF' resolves on every machine but the A1 mini.
+printers                     = ["h2c", "h3c", "x2d", "x1c", "p1s", "p1p", "a1"]
+description                  = "Nylon 6 mit 20 % Kohlenstofffaser von SUNLU. Laut aktuellem Datenblatt 203 °C Wärmeformbeständigkeit (0.45 MPa), 112 MPa Zugfestigkeit und 8600 MPa Biegemodul. Verlangt eine gehärtete Düse, Kleber auf der Textured-PEI-Platte und vor allem trockenes Material."
+
+# Source: SUNLU TDS SL-TE-WI-072 A/1 (2026-03-10) and the SUNLU store pages.
+# SUNLU states 270 – 290 °C and printed its test bars at 280 °C; the base
+# profile runs 290 °C. The preset takes SUNLU's own test temperature.
+[temperature]
+nozzle                       = 280
+nozzle_initial               = 285
+range_low                    = 270
+range_high                   = 290
+# Bambu's value for 'Generic PA-CF'. Bambu uses it to warn when the bed runs
+# hotter than the material tolerates, not as a glass transition (SUNLU: Tg
+# 65 °C, HDT 203 °C) — the Tg would flag SUNLU's own bed range.
+vitrification                = 130
+# SUNLU: 50 – 70 °C on Textured PEI with glue; the base profile runs 100 °C.
+# The upper end of SUNLU's window: fibre keeps shrinkage low, the warmer bed
+# still helps the first layer of a nylon.
+bed                          = 70
+bed_initial                  = 70
+
+# 'Bambu PA6-CF' (same matrix and fibre) measures 0.96; 'Generic PA-CF' keeps
+# 1.0. SUNLU states no value.
+[flow]
+ratio                        = 0.96
+
+# 'Generic PA-CF @BBL X1C': 8 mm³/s on every nozzle. SUNLU's 50 – 100 mm/s at
+# 0.2 mm layers and 0.42 mm lines ends at about 8.4 mm³/s, so both agree.
+# No 0.2 mm profile exists for any fibre-filled material.
+[volumetric_flow]
+"0.4" = 8.0
+"0.6" = 8.0
+
+# SUNLU: fan on, no percentage. The library's PA-CF values stay: little air
+# keeps the layers of a nylon bonded.
+[cooling]
+fan_min_speed                = 10
+fan_max_speed                = 30
+overhang_fan_speed           = 40
+slow_down_layer_time         = 2
+fan_cooling_layer_time       = 5
+close_fan_the_first_x_layers = 3
+
+# SUNLU: retraction 0.8 – 1.2 mm; the lower end. The base profile leaves both
+# to the machine. Fibre raises the melt viscosity, so stringing stays low.
+[retraction]
+z_hop                        = 0.4
+length                       = 0.8

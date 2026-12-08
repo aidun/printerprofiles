@@ -1,6 +1,6 @@
 id                           = "geeetech-pla-silk"
 label                        = "Geeetech PLA Silk"
-order                        = 19
+order                        = 20
 short                        = "PLA Silk"
 brand                        = "Geeetech"
 material                     = "PLA"

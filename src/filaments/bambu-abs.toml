@@ -1,6 +1,6 @@
 id                           = "bambu-abs"
 label                        = "Bambu ABS"
-order                        = 27
+order                        = 28
 short                        = "ABS"
 brand                        = "Bambu Lab"
 material                     = "ABS"

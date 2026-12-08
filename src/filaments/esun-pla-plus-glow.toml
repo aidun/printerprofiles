@@ -1,6 +1,6 @@
 id                           = "esun-pla-plus-glow"
 label                        = "eSUN PLA+ Glow"
-order                        = 12
+order                        = 13
 short                        = "PLA+ Glow"
 brand                        = "eSUN"
 material                     = "PLA"

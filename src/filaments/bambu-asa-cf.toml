@@ -1,6 +1,6 @@
 id                           = "bambu-asa-cf"
 label                        = "Bambu ASA-CF"
-order                        = 29
+order                        = 30
 short                        = "ASA-CF"
 brand                        = "Bambu Lab"
 material                     = "ASA-CF"

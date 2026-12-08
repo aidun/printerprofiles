@@ -1,6 +1,6 @@
 id                           = "esun-petg-transparent"
 label                        = "eSUN PETG Transparent"
-order                        = 14
+order                        = 15
 short                        = "PETG Transparent"
 brand                        = "eSUN"
 material                     = "PETG"

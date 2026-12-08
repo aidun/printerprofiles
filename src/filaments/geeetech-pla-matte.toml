@@ -1,6 +1,6 @@
 id                           = "geeetech-pla-matte"
 label                        = "Geeetech PLA Matte"
-order                        = 18
+order                        = 19
 short                        = "PLA Matte"
 brand                        = "Geeetech"
 material                     = "PLA"

@@ -1,6 +1,6 @@
 id                           = "geeetech-petg"
 label                        = "Geeetech PETG"
-order                        = 20
+order                        = 21
 short                        = "PETG"
 brand                        = "Geeetech"
 material                     = "PETG"

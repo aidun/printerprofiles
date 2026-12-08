@@ -1,6 +1,6 @@
 id                           = "bambu-petg-hf"
 label                        = "Bambu PETG HF"
-order                        = 24
+order                        = 25
 short                        = "PETG HF"
 brand                        = "Bambu Lab"
 material                     = "PETG"

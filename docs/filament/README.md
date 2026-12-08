@@ -2,9 +2,9 @@
 
 [← Zurück zur Übersicht](../../README.md)
 
-29 Materialien von vier Herstellern, jeweils als eigenes Datenblatt mit Kennwerten,
-Volumenströmen je Drucker und den materialtypischen Fallstricken. Sieben
-Materialklassen: PLA, PETG, PETG-CF, TPU, ABS, ASA und ASA-CF.
+30 Materialien von vier Herstellern, jeweils als eigenes Datenblatt mit Kennwerten,
+Volumenströmen je Drucker und den materialtypischen Fallstricken. Acht
+Materialklassen: PLA, PETG, PETG-CF, TPU, ABS, ASA, ASA-CF und PA6-CF.
 
 | Material | Düsen | Besonderheit | Status | Datenblatt |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Materialklassen: PLA, PETG, PETG-CF, TPU, ABS, ASA und ASA-CF.
 | **SUNLU PETG Matte** | 0.2 · 0.4 · 0.6 | matt | 🔵 Startwert | [öffnen](sunlu-petg-matte.md) |
 | **SUNLU TPU** | 0.4 · 0.6 | 🧵 flexibel | 🔵 Startwert | [öffnen](sunlu-tpu.md) |
 | **SUNLU ABS** | 0.2 · 0.4 · 0.6 | 🔥 Kammer nötig | 🔵 Startwert | [öffnen](sunlu-abs.md) |
+| **SUNLU PA6-CF** | 0.4 · 0.6 | 🧱 faserverstärkt · ⚠️ abrasiv · 💦 trocknen zwingend | 🔵 Startwert | [öffnen](sunlu-pa6-cf.md) |
 | **eSUN PLA+** | 0.2 · 0.4 · 0.6 | zäh | 🔵 Startwert | [öffnen](esun-pla-plus.md) |
 | **eSUN PLA+ Glow** | 0.4 · 0.6 | ⚠️ abrasiv | 🔵 Startwert | [öffnen](esun-pla-plus-glow.md) |
 | **eSUN PETG** | 0.2 · 0.4 · 0.6 | | 🔵 Startwert | [öffnen](esun-petg.md) |
@@ -44,6 +45,7 @@ Materialklassen: PLA, PETG, PETG-CF, TPU, ABS, ASA und ASA-CF.
 ✨ Glanzadditiv, braucht wenig Kühlung — kein 0.2-mm-Profil in der Bibliothek ·
 🧱 kohlenstofffaserverstärkt, steif und spröde, immer mattschwarz ·
 ☀️ UV- und witterungsstabil, für Außenteile ·
+💦 nimmt binnen Stunden Wasser auf, nur frisch getrocknet drucken ·
 🔥 geschlossene Kammer erforderlich, auf der A1 mini nicht verfügbar
 
 ---
@@ -55,15 +57,15 @@ Volumenstrom bezogen auf den X1 Carbon mit 0.4-mm-Düse; die übrigen Drucker we
 
 ### SUNLU
 
-| | PLA | PLA Glow | PLA Transp. | PETG | PETG Glow | PETG Transp. | PETG 2.0 | PETG Matte | TPU | ABS |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Düse | 215 °C | 225 °C | 223 °C | 240 °C | 248 °C | 252 °C | 245 °C | 240 °C | 225 °C | 260 °C |
-| Bett | 55 °C | 55 °C | 55 °C | 70 °C | 70 °C | 70 °C | 70 °C | 70 °C | 35 °C | 95 °C |
-| Glasübergang | 55 °C | 55 °C | 55 °C | 71 °C | 71 °C | 71 °C | 71 °C | 71 °C | 30 °C | **108 °C** |
-| Flussrate | 0.98 | 0.96 | 0.98 | 0.95 | 0.98 | 0.95 | 0.95 | 0.95 | 1.00 | 0.95 |
-| Lüfter | 60–100 % | 60–100 % | 30–60 % | 30–40 % | 20–30 % | 15–25 % | 30–40 % | 30–40 % | 100 % | 10–30 % |
-| Volumenstrom | 15.0 | 10.5 | 12.8 | 14.0 | 11.0 | 11.9 | 14.0 | 12.0 | 3.2 | 15.0 |
-| Trocknung | 45/6 h | 45/6 h | 45/6 h | 65/8 h | 65/8 h | 65/8 h | 65/8 h | 65/8 h | 50/8 h | 80/6 h |
+| | PLA | PLA Glow | PLA Transp. | PETG | PETG Glow | PETG Transp. | PETG 2.0 | PETG Matte | TPU | ABS | PA6-CF |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Düse | 215 °C | 225 °C | 223 °C | 240 °C | 248 °C | 252 °C | 245 °C | 240 °C | 225 °C | 260 °C | 280 °C |
+| Bett | 55 °C | 55 °C | 55 °C | 70 °C | 70 °C | 70 °C | 70 °C | 70 °C | 35 °C | 95 °C | 70 °C |
+| Glasübergang | 55 °C | 55 °C | 55 °C | 71 °C | 71 °C | 71 °C | 71 °C | 71 °C | 30 °C | **108 °C** | 65 °C |
+| Flussrate | 0.98 | 0.96 | 0.98 | 0.95 | 0.98 | 0.95 | 0.95 | 0.95 | 1.00 | 0.95 | 0.96 |
+| Lüfter | 60–100 % | 60–100 % | 30–60 % | 30–40 % | 20–30 % | 15–25 % | 30–40 % | 30–40 % | 100 % | 10–30 % | 10–30 % |
+| Volumenstrom | 15.0 | 10.5 | 12.8 | 14.0 | 11.0 | 11.9 | 14.0 | 12.0 | 3.2 | 15.0 | 8.0 |
+| Trocknung | 45/6 h | 45/6 h | 45/6 h | 65/8 h | 65/8 h | 65/8 h | 65/8 h | 65/8 h | 50/8 h | 80/6 h | 80/24 h |
 
 ### eSUN
 
@@ -140,9 +142,10 @@ führt — und diese Bibliothek kennt für Silk **keine 0.2-mm-Variante**.
 | Halterungen, Clips, Rastverbindungen | **eSUN PLA+** · Geeetech PLA+ 2.0 |
 | Wärme, Sonne, mechanische Dauerlast | jedes PETG |
 | Dauerhaft über 70 °C | **Bambu ASA** · eSUN ABS+ · Bambu ABS · SUNLU ABS — nur mit geschlossener Kammer |
-| Dauerhaft über 100 °C | **Bambu ASA-CF** · **SUNLU ABS** — beide 108 °C |
+| Dauerhaft über 100 °C | **SUNLU PA6-CF** — 203 °C · **Bambu ASA-CF** · **SUNLU ABS** — beide 108 °C |
 | Sonne, Regen, Außeneinsatz | **Bambu ASA** · **Bambu ASA-CF** — ABS verkreidet, PETG wird spröde |
-| Höchste Steifigkeit, geringes Gewicht | **Bambu ASA-CF** · **Bambu PETG-CF** · **eSUN PETG-CF** |
+| Höchste Steifigkeit, geringes Gewicht | **SUNLU PA6-CF** · **Bambu ASA-CF** · **Bambu PETG-CF** · **eSUN PETG-CF** |
+| Zahnräder, Gleitteile, Wärme am Motor | **SUNLU PA6-CF** |
 | Steifigkeit ohne geschlossene Kammer | **Bambu PETG-CF** · **eSUN PETG-CF** |
 | Dichtungen, Puffer, griffige Auflagen | **SUNLU TPU** |
 | Belastbar **und** schnell | **Bambu PETG HF** |
@@ -215,17 +218,17 @@ unabhängig von der Matrix und vom Hersteller:
 
 Der Unterschied liegt in der Matrix — und bei gleicher Matrix im Hersteller:
 
-| | [Bambu PETG-CF](bambu-petg-cf.md) | [eSUN PETG-CF](esun-petg-cf.md) | [Bambu ASA-CF](bambu-asa-cf.md) |
-|---|---|---|---|
-| Glasübergang | 70 °C | 70 °C | **108 °C** |
-| Geschlossene Kammer | nicht nötig | nicht nötig | **zwingend** |
-| Verfügbar auf | allen acht Geräten | allen acht Geräten | sieben — ohne A1 mini |
-| Volumenstrom 0.4 mm | 11.5 | 11.5 | **18.0** |
-| Deckel auf A1 / A1 mini | 9.0 | **8.0** | — |
-| Deckel auf H3C | **6.0** | — | — |
-| Bett | 70 °C | **80 °C** | 100 °C |
-| Trocknung | 70/8 h | **65/8 h** | 80/8 h |
-| UV-stabil | nein | nein | **ja** |
+| | [Bambu PETG-CF](bambu-petg-cf.md) | [eSUN PETG-CF](esun-petg-cf.md) | [Bambu ASA-CF](bambu-asa-cf.md) | [SUNLU PA6-CF](sunlu-pa6-cf.md) |
+|---|---|---|---|---|
+| Glasübergang | 70 °C | 70 °C | **108 °C** | 65 °C, Wärmeform. **203 °C** |
+| Geschlossene Kammer | nicht nötig | nicht nötig | **zwingend** | nicht nötig |
+| Verfügbar auf | allen acht Geräten | allen acht Geräten | sieben — ohne A1 mini | sieben — ohne A1 mini |
+| Volumenstrom 0.4 mm | 11.5 | 11.5 | **18.0** | 8.0 |
+| Deckel auf A1 / A1 mini | 9.0 | **8.0** | — | — |
+| Deckel auf H3C | **6.0** | — | — | — |
+| Bett | 70 °C | **80 °C** | 100 °C | 70 °C, mit Kleber |
+| Trocknung | 70/8 h | **65/8 h** | 80/8 h | **80/24 h** |
+| UV-stabil | nein | nein | **ja** | nein |
 
 Die beiden PETG-CF unterscheiden sich in der Matrix nicht, wohl aber im Deckel für
 den Volumenstrom: Bambu gibt auf A1 und A1 mini 9 mm³/s frei, das generische Profil,
