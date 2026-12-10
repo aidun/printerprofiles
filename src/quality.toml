@@ -14,7 +14,11 @@
 # No scarf seam: with aligned seams it snaps into concave corners such as
 # cut-out stars, and the 10 mm ramp then runs out beside the hole; SUNLU PETG
 # on the H2C left rough streaks exactly there. Bambu leaves it off for every
-# material, so the filament profile decides. Quality, with three walls,
+# material, so the filament profile decides.
+# No speed smoothing around overhangs either: Bambu spreads the overhang
+# slowdown over 1 – 1.5 cm of the flat wall beside it, and that band showed as
+# streaks next to cut-outs (SUNLU PETG, H2C). Without it the slowdown stays on
+# the overhang itself. Quality, with three walls,
 # also prints the outer wall between two inner walls and adds the Arachne wall
 # generator for fine detail.
 #
@@ -43,6 +47,7 @@ enable_arc_fitting                   = "1"
 wall_infill_order                    = "inner-outer-inner wall/infill"
 seam_placement_away_from_overhangs   = "1"
 reduce_crossing_wall                 = "1"
+smooth_speed_discontinuity_area      = "0"
 wall_generator                       = "arachne"
 [quality.speed]
 outer_wall_speed    = 0.60
@@ -72,6 +77,7 @@ enable_arc_fitting                   = "1"
 # the travel then shows as gaps and strings on the surface (SUNLU PETG Matte).
 seam_placement_away_from_overhangs   = "1"
 reduce_crossing_wall                 = "1"
+smooth_speed_discontinuity_area      = "0"
 [normal.speed]
 outer_wall_speed    = 1.00
 inner_wall_speed    = 1.00

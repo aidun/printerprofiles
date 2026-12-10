@@ -18,7 +18,7 @@ die bei normalem PETG gern sichtbar werden. Temperaturen und Kühlung entspreche
 | Glasübergang | 71 °C | +16 °C |
 | Flussrate | 0.95 | −0.03 |
 | Lüfter | **30 – 40 %** | stark reduziert, schmales Fenster |
-| Überhangkühlung | 60 % | reduziert |
+| Überhangkühlung | 90 % | reduziert; wie Generic PETG, gegen durchhängende Überhänge |
 | Z-Hop | **0.2 mm** wie Bambu PETG Matte | −0.2 mm, hoher Hub zieht Fäden |
 | Einzug | **0.8 mm**, Wischweg 2 mm | gegen Fäden und Lücken in der Wand |
 | Abrasiv | nein | |

@@ -42,7 +42,7 @@ def known_keys(lib: Library) -> tuple[set[str], set[str]]:
     own = {"type", "from", "version", "name", "inherits", "compatible_printers"}
     # Options Bambu Studio knows but no library profile sets; checked against
     # the strings in the Bambu Studio binary.
-    studio_only = {"support_critical_regions_only"}
+    studio_only = {"support_critical_regions_only", "smooth_speed_discontinuity_area"}
     return filament | own, process | own | studio_only
 
 

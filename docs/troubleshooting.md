@@ -171,6 +171,13 @@ Bambu Studio unter *Qualität → Naht* den Scarf-Naht-Typ auf *Keine* zurückse
 (oranges Rückgängig-Symbol) und neu slicen. Das gilt genauso für die Wandreihenfolge
 *innen-außen-innen* in *Normal*-Projekten mit zwei Wänden.
 
+Eine zweite, schwächere Spur derselben Art legt die Glättung des
+Geschwindigkeitsübergangs (`smooth_speed_discontinuity_area`): Bambu verteilt das
+Abbremsen an Überhängen über 1–1.5 cm der glatten Wand daneben. *Qualität* und
+*Normal* schalten sie aus. Bei PETG hilft zusätzlich eine langsamere Außenwand
+(100 statt 200 mm/s auf dem H2C) im Projekt; ein Filamentprofil kann das Tempo der
+Außenwand nicht setzen.
+
 ---
 
 ## Maßhaltigkeit
@@ -252,9 +259,8 @@ Sie setzt Baumstützen, die beim Druck fest stehen und sich danach sauber lösen
 |---|---|---|---|
 | `support_interface_top_layers` | 2 | 3 | festere Auflage für das Teil |
 | `support_interface_spacing` | 0.5 | 0.3 | glattere Unterseite |
-| `support_object_xy_distance` | 0.35 | 0.45 | Äste schmelzen nicht an Wänden an |
+| `support_object_xy_distance` | 0.35 | 0.8 | Äste streifen nicht an Wänden entlang |
 | `tree_support_wall_count` | auto | 2 | steifere Äste, hohe Bäume knicken nicht |
-| `support_critical_regions_only` | aus | an | Stützen nur an kritischen Stellen wie spitzen Enden und Auskragungen |
 | `support_on_build_plate_only` | aus | an | Äste stehen nur auf dem Bett, nie auf dem Teil |
 | `support_interface_speed` | 80 mm/s | 50 mm/s | Kontaktbahnen liegen gleichmäßiger |
 
@@ -306,11 +312,10 @@ Löst sich die Kontaktschicht schon während des Drucks vom Teil, hilft als Erfa
 ein Luftspalt von 0.1 mm statt 0. Die Einstellungen folgen Bambus Empfehlung für
 Stützfilament; am Gerät gedruckt ist diese Kombination hier noch nicht.
 
-Beide Einschränkungen lassen bewusst Überhänge ungestützt: flache Überhänge, die
-keine kritische Stelle sind, und solche, unter denen kein Ast das Bett erreicht.
-Bambu Studio warnt dabei nicht. Vor dem Druck in der Vorschau prüfen, ob alle
-wichtigen Überhänge gestützt sind; sonst im Slicer `support_critical_regions_only`
-oder `support_on_build_plate_only` ausschalten.
+Die Einschränkung auf das Bett lässt bewusst Überhänge ungestützt, unter denen kein
+Ast das Bett erreicht, etwa die Decke eines Ausschnitts in der Wand. Bambu Studio
+warnt dabei nicht. Vor dem Druck in der Vorschau prüfen, ob alle wichtigen Überhänge
+gestützt sind; sonst im Slicer `support_on_build_plate_only` ausschalten.
 
 ---
 

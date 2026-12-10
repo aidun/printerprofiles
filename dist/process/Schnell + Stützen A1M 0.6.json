@@ -225,7 +225,6 @@
     "support_base_pattern": "default",
     "support_base_pattern_spacing": "2.5",
     "support_bottom_z_distance": "0.2",
-    "support_critical_regions_only": "1",
     "support_expansion": "0",
     "support_filament": "0",
     "support_interface_bottom_layers": "2",
@@ -244,7 +243,7 @@
     "support_ironing_spacing": "0.15",
     "support_ironing_speed": "30",
     "support_line_width": "0.62",
-    "support_object_xy_distance": "0.45",
+    "support_object_xy_distance": "0.8",
     "support_on_build_plate_only": "1",
     "support_speed": [
         "150"

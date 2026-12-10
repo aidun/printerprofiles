@@ -24,9 +24,8 @@ label = "Stützen"
 enable_support               = "1"
 support_interface_top_layers = "3"     # Bambu: 2 — firmer bed for the part
 support_interface_spacing    = "0.3"   # Bambu: 0.5 — cleaner underside
-support_object_xy_distance   = "0.45"  # Bambu: 0.35 — keeps trees off the walls
+support_object_xy_distance   = "0.8"   # Bambu: 0.35 — at 0.45 branches still scarred the walls
 tree_support_wall_count      = "2"     # Bambu: -1 (auto) — stiffer branches
-support_critical_regions_only = "1"    # Bambu: 0 — only sharp tails, cantilevers etc.
 support_on_build_plate_only  = "1"     # Bambu: 0 — no branches standing on the part
 
 # The part copies the top interface layer onto its underside. A slower interface

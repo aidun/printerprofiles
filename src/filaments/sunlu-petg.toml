@@ -37,10 +37,14 @@ ratio                        = 0.95
 "0.4" = 14.0
 "0.6" = 16.0
 
+# Overhang fan 90 % as in 'Generic PETG': at 40 – 60 % the underside of an
+# unsupported sleeve sagged and the ceiling of cut-out stars frayed. Confirmed
+# on the H2C, 0.4 mm, Normal; the other opaque PETG follow, glow and
+# transparent keep their lower values.
 [cooling]
 fan_min_speed                = 30
 fan_max_speed                = 40
-overhang_fan_speed           = 60
+overhang_fan_speed           = 90
 slow_down_layer_time         = 6
 fan_cooling_layer_time       = 20
 close_fan_the_first_x_layers = 2

@@ -234,6 +234,9 @@ class TestSources(unittest.TestCase):
         for key in surface:
             self.assertNotIn(key, self.levels["fast"]["parameters"])
         self.assertEqual(self.levels["quality"]["parameters"]["wall_generator"], "arachne")
+        for level_id in ("quality", "normal"):
+            self.assertEqual(
+                self.levels[level_id]["parameters"]["smooth_speed_discontinuity_area"], "0")
         # The outer wall between two inner walls needs three walls; with two,
         # every travel would start on the outer wall.
         self.assertEqual(self.levels["quality"]["parameters"]["wall_infill_order"],
@@ -431,9 +434,10 @@ class TestSupportPresets(unittest.TestCase):
         self.assertEqual(preset["enable_support"], "1")
         self.assertEqual(preset["support_interface_top_layers"], "3")
         self.assertEqual(preset["support_interface_spacing"], "0.3")
-        self.assertEqual(preset["support_object_xy_distance"], "0.45")
+        self.assertEqual(preset["support_object_xy_distance"], "0.8")
         self.assertEqual(preset["tree_support_wall_count"], "2")
-        self.assertEqual(preset["support_critical_regions_only"], "1")
+        # Every overhang gets support; critical-only left a sleeve sagging.
+        self.assertNotIn("support_critical_regions_only", preset)
         self.assertEqual(preset["support_on_build_plate_only"], "1")
         self.assertEqual(preset["support_interface_speed"], ["50", "50"])
 

@@ -18,7 +18,7 @@ und Feuchtigkeit.
 | Glasübergang | 71 °C | +16 °C |
 | Flussrate | 0.95 | −0.03 |
 | Lüfter | **30 – 40 %** | stark reduziert, schmales Fenster |
-| Überhangkühlung | 60 % | reduziert |
+| Überhangkühlung | 90 % | reduziert; wie Generic PETG, gegen durchhängende Überhänge |
 | Z-Hop | **0.6 mm** | +0.2 mm |
 | Abrasiv | nein | |
 | Trocknung | **65 °C / 8 h** | wärmer und länger |

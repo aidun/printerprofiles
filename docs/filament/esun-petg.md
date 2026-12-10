@@ -19,7 +19,7 @@ am Bett schwächer und bekommt eine um 5 °C höhere Betttemperatur.
 | Glasübergang | 71 °C | gleich |
 | Flussrate | 0.95 | −0.01 |
 | Lüfter | **30 – 40 %** | gleich |
-| Überhangkühlung | 60 % | gleich |
+| Überhangkühlung | 90 % | gleich |
 | Z-Hop | 0.6 mm | gleich |
 | Abrasiv | nein | |
 | Trocknung | **65 °C / 8 h** | gleich |

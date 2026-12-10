@@ -267,6 +267,7 @@
         "0"
     ],
     "smooth_coefficient": "4",
+    "smooth_speed_discontinuity_area": "0",
     "solid_infill_filament": "0",
     "sparse_infill_acceleration": [
         "100%",

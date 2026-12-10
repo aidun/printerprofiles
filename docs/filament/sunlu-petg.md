@@ -19,7 +19,7 @@ verliert bei zu starker Kühlung die Schichthaftung.
 | Glasübergang | 71 °C | +16 °C |
 | Flussrate | 0.95 | −0.03 · 🔵 nicht gemessen |
 | Lüfter | **30 – 40 %** | stark reduziert, schmales Fenster |
-| Überhangkühlung | 60 % | reduziert |
+| Überhangkühlung | 90 % | reduziert; wie Generic PETG, gegen durchhängende Überhänge |
 | Z-Hop | **0.6 mm** | +0.2 mm |
 | Einzug | **0.8 mm**, Wischweg 2 mm | gegen Fäden und Wulst an der Naht · 🟢 gedruckt |
 | Abrasiv | nein | |

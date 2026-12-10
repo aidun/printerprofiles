@@ -20,7 +20,7 @@ Belastung für die Düse. Der Durchsatz bleibt dafür der niedrigste.
 | Glasübergang | 80 °C | +9 °C |
 | Flussrate | 0.95 | gleich |
 | Lüfter | **30 – 40 %** | Untergrenze höher, Obergrenze niedriger |
-| Überhangkühlung | 60 % | gleich |
+| Überhangkühlung | 90 % | gleich |
 | Z-Hop | 0.6 mm | gleich |
 | Abrasiv | nein — Messingdüse genügt | |
 | Trocknung | 65 °C / 8 h | gleich |
